@@ -1,0 +1,376 @@
+/* ========================
+   PORTFOLIO STYLES
+   Author: Kamilus Aditya
+   ======================== */
+
+/* ========================
+   FONTS & GLOBAL STYLES
+   ======================== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================
+   CSS VARIABLES - LIGHT MODE
+   ======================== */
+:root {
+  /* Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f4f6;
+  --bg-tertiary: #f9fafb;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+  --border-color: #e5e7eb;
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --card-bg: #ffffff;
+  
+  /* Accent Colors */
+  --accent-primary: #06b6d4;
+  --accent-secondary: #22d3ee;
+}
+
+/* ========================
+   CSS VARIABLES - DARK MODE
+   ======================== */
+html.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #1a1f3a;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+  --border-color: #334155;
+  --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  --card-bg: #1e293b;
+}
+
+/* ========================
+   BASE STYLES
+   ======================== */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+.theme-transition {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ========================
+   UTILITY CLASSES
+   ======================== */
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.hero-shape {
+  background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  position: relative;
+}
+
+.hero-shape img {
+  transform: none !important;
+  transition: none !important;
+}
+
+/* ========================
+   CARD STYLES
+   ======================== */
+.card-hover {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================
+   NAVBAR STYLES
+   ======================== */
+.navbar-blur {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.95);
+  transition: background-color 0.3s ease;
+}
+
+html.dark .navbar-blur {
+  background-color: rgba(15, 23, 42, 0.95);
+  border-bottom: 1px solid rgba(100, 116, 139, 0.1);
+}
+
+html.dark .navbar-blur a {
+  color: var(--text-secondary);
+}
+
+html.dark .navbar-blur a:hover {
+  color: var(--accent-primary);
+}
+
+html.dark .navbar-blur .text-gray-800 {
+  color: var(--text-primary);
+}
+
+/* ========================
+   MOBILE MENU STYLES
+   ======================== */
+html.dark #mobileMenu {
+  background-color: var(--bg-secondary);
+}
+
+html.dark #mobileMenu a {
+  color: var(--text-secondary);
+}
+
+html.dark #mobileMenu a:hover {
+  background-color: rgba(6, 182, 212, 0.1) !important;
+  color: var(--accent-primary);
+}
+
+/* ========================
+   SECTION STYLES
+   ======================== */
+html.dark section {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+html.dark section#beranda {
+  background-color: var(--bg-primary);
+}
+
+html.dark section#tentang,
+html.dark section#pengalaman {
+  background-color: var(--bg-primary);
+}
+
+html.dark section#portfolio,
+html.dark section#contact {
+  background-color: var(--bg-secondary);
+}
+
+/* ========================
+   TYPOGRAPHY - DARK MODE
+   ======================== */
+html.dark h1,
+html.dark h2,
+html.dark h3,
+html.dark h4,
+html.dark h5,
+html.dark h6 {
+  color: var(--text-primary);
+}
+
+html.dark p {
+  color: var(--text-secondary);
+}
+
+html.dark span {
+  color: inherit;
+}
+
+/* ========================
+   LINKS - DARK MODE
+   ======================== */
+html.dark a {
+  color: var(--accent-primary);
+}
+
+html.dark a:hover {
+  color: var(--accent-secondary);
+}
+
+/* ========================
+   CARDS - DARK MODE
+   ======================== */
+html.dark .bg-white {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+}
+
+html.dark .bg-gray-50 {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+html.dark [class*="bg-white"] {
+  background-color: var(--card-bg);
+}
+
+html.dark [class*="bg-gray-50"] {
+  background-color: var(--bg-secondary);
+}
+
+/* ========================
+   FORM ELEMENTS - DARK MODE
+   ======================== */
+html.dark label {
+  color: var(--text-primary);
+}
+
+html.dark input,
+html.dark textarea {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: var(--text-tertiary);
+}
+
+html.dark input:focus,
+html.dark textarea:focus {
+  background-color: var(--bg-secondary);
+  border-color: var(--accent-primary);
+}
+
+/* ========================
+   BUTTONS - DARK MODE
+   ======================== */
+html.dark .bg-gray-800 {
+  background-color: var(--bg-secondary);
+}
+
+/* Button cyan dengan teks putih */
+html.dark .bg-cyan-500 {
+  background-color: var(--accent-primary) !important;
+  color: #ffffff !important;
+}
+
+html.dark .bg-cyan-500:hover {
+  background-color: var(--accent-secondary) !important;
+}
+
+html.dark .bg-cyan-500.text-white {
+  color: #ffffff !important;
+}
+
+/* Button dengan border dan background putih */
+html.dark .bg-white.border-2.border-cyan-500 {
+  background-color: transparent !important;
+  color: var(--accent-primary) !important;
+  border-color: var(--accent-primary) !important;
+}
+
+html.dark .bg-white.border-2.border-cyan-500:hover {
+  background-color: rgba(6, 182, 212, 0.1) !important;
+}
+
+/* ========================
+   TEXT COLORS - DARK MODE
+   ======================== */
+html.dark .text-gray-600,
+html.dark .text-gray-700,
+html.dark .text-gray-400 {
+  color: var(--text-secondary);
+}
+
+html.dark .text-gray-900 {
+  color: var(--text-primary);
+}
+
+html.dark .text-cyan-500 {
+  color: var(--accent-primary) !important;
+}
+
+/* ========================
+   BORDERS - DARK MODE
+   ======================== */
+html.dark .border-gray-300 {
+  border-color: var(--border-color);
+}
+
+html.dark .border-gray-800 {
+  border-color: var(--border-color);
+}
+
+/* ========================
+   HOVER EFFECTS - DARK MODE
+   ======================== */
+html.dark .hover\:bg-cyan-50:hover {
+  background-color: rgba(6, 182, 212, 0.1);
+}
+
+/* ========================
+   SHADOWS - DARK MODE
+   ======================== */
+html.dark .shadow-md {
+  box-shadow: var(--card-shadow);
+}
+
+html.dark .shadow-lg {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* ========================
+   FOOTER - DARK MODE
+   ======================== */
+html.dark footer {
+  background-color: var(--bg-tertiary);
+  color: var(--text-secondary);
+}
+
+html.dark footer a {
+  color: var(--text-secondary);
+}
+
+html.dark footer a:hover {
+  color: var(--accent-primary);
+}
+
+/* ========================
+   ANIMATIONS
+   ======================== */
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================
+   RESPONSIVE STYLES
+   ======================== */
+@media (max-width: 768px) {
+  .hero-shape {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+/* ========================
+   PRINT STYLES
+   ======================== */
+@media print {
+  .navbar-blur,
+  #scrollToTop,
+  #themeToggle {
+    display: none;
+  }
+}

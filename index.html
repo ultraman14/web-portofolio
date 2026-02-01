@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Kamilus Aditya</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="smooth-scroll theme-transition">
+    <!-- Navbar -->
+    <nav class="fixed w-full top-0 z-50 navbar-blur shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex-shrink-0">
+            <a href="#" class="text-xl font-bold text-gray-800">KACPW</a>
+          </div>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#beranda"
+              class="text-gray-700 hover:text-cyan-500 transition"
+              >Beranda</a
+            >
+            <a
+              href="#tentang"
+              class="text-gray-700 hover:text-cyan-500 transition"
+              >Tentang Saya</a
+            >
+            <a
+              href="#portfolio"
+              class="text-gray-700 hover:text-cyan-500 transition"
+              >Portfolio</a
+            >
+            <a
+              href="#pengalaman"
+              class="text-gray-700 hover:text-cyan-500 transition"
+              >Keahlian</a
+            >
+            <a
+              href="#contact"
+              class="text-gray-700 hover:text-cyan-500 transition"
+              >Contact</a
+            >
+          </div>
+
+          <!-- Language & Theme Toggle -->
+          <div class="hidden md:flex items-center space-x-4">
+            <button class="text-gray-600 hover:text-cyan-500">
+              <i class="fas fa-globe"></i> ID
+            </button>
+            <button id="themeToggle" class="text-gray-600 hover:text-cyan-500">
+              <i class="fas fa-moon"></i>
+            </button>
+          </div>
+
+          <!-- Mobile menu button -->
+          <div class="md:hidden">
+            <button
+              id="mobileMenuBtn"
+              class="text-gray-700 hover:text-cyan-500"
+            >
+              <i class="fas fa-bars text-2xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden md:hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 bg-white shadow-lg">
+          <a
+            href="#beranda"
+            class="block px-3 py-2 text-gray-700 hover:bg-cyan-50 rounded"
+            >Beranda</a
+          >
+          <a
+            href="#tentang"
+            class="block px-3 py-2 text-gray-700 hover:bg-cyan-50 rounded"
+            >Tentang Saya</a
+          >
+          <a
+            href="#portfolio"
+            class="block px-3 py-2 text-gray-700 hover:bg-cyan-50 rounded"
+            >Portfolio</a
+          >
+          <a
+            href="#pengalaman"
+            class="block px-3 py-2 text-gray-700 hover:bg-cyan-50 rounded"
+            >Keahlian</a
+          >
+          <a
+            href="#contact"
+            class="block px-3 py-2 text-gray-700 hover:bg-cyan-50 rounded"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="pt-24 pb-16 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <p class="text-cyan-500 font-medium mb-2">Halo Semua 👋, Saya</p>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+              Kamilus Aditya Catur Putra Widianto
+            </h1>
+            <p class="text-xl text-gray-600 mb-4">
+              Saya Seorang
+              <span class="text-cyan-500 font-semibold"
+                >Junior Web Developer</span
+              >
+            </p>
+            <p class="text-gray-600 mb-8">
+              Mahasiswa Teknik Informatika dari Universitas Negeri Surabaya
+              dengan minat yang mendalam terhadap ekosistem JavaScript. Saya
+              adalah seorang penggemar teknologi yang bersemangat dalam
+              membangun solusi web modern dan saat ini sedang mencari kesempatan
+              magang untuk berkolaborasi dengan tim profesional dan
+              berkontribusi secara teknis dalam pengembangan produk web
+              inovatif.
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="#contact"
+                class="bg-cyan-500 text-white px-6 py-3 rounded-full hover:bg-cyan-600 transition"
+              >
+                Download CV
+              </a>
+              <a
+                href="#tentang"
+                class="bg-white text-cyan-500 border-2 border-cyan-500 px-6 py-3 rounded-full hover:bg-cyan-50 transition"
+              >
+                Tentang Saya
+              </a>
+            </div>
+          </div>
+
+          <div class="flex justify-center">
+            <div
+              class="hero-shape w-80 h-80 flex items-end justify-center overflow-hidden"
+            >
+              <!-- Ganti dengan foto Anda -->
+              <img
+                src="image/foto.png"
+                alt="Profile"
+                class="h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12">
+          <div>
+            <p class="text-cyan-500 font-medium mb-2">Tentang Saya</p>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">
+              Yuk, kenalan dengan saya!
+            </h2>
+            <p class="text-gray-600 mb-4">
+              Saya secara aktif mengembangkan keterampilan pengembangan web
+              saya, dengan spesialisasi dalam React untuk frontend dan Node.js
+              untuk backend. Dalam proyek pengembangan, saya telah berhasil
+              mengintegrasikan Large Language Models (LLM) untuk fitur
+              generatif, sambil secara konsisten menerapkan prinsip desain
+              responsif dan pengembangan aplikasi yang efisien untuk memastikan
+              pengalaman pengguna yang berkualitas tinggi.
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="#contact"
+                class="bg-cyan-500 text-white px-6 py-3 rounded-full hover:bg-cyan-600 transition"
+              >
+                Hubungi Saya
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-cyan-500 font-medium mb-2">Hubungi Saya</p>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Mari berteman</h2>
+            <p class="text-gray-600 mb-6">
+              Ingin terhubung dan berkolaborasi? Hubungi saya melalui email atau
+              ikuti akun media sosial saya untuk tetap terhubung! Saya senang
+              berbagi insight, berdiskusi, dan menjalin koneksi baru.
+            </p>
+
+            <div class="flex gap-4 mb-8">
+              <a
+                href="https://instagram.com/kamilusaditya"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61587123879963"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/kamilusaditya"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a
+                href="https://github.com/ultraman14"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <p class="text-cyan-500 font-medium mb-2">Portfolio</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Project Saya
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Kumpulan project yang telah saya buat. Setiap project mencerminkan
+            dedikasi, kreativitas dan kemampuan teknis saya untuk menciptakan
+            solusi inovatif yang berdampak dan bermakna.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Project Card 1 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+            <img
+              src="image/personal-note-app.png"
+              alt="Project 1"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span class="text-sm text-gray-500">Fundamental</span>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Personal Note App API
+              </h3>
+              <p class="text-gray-600 mb-4">
+                RESTful API ini dirancang untuk menangani operasi CRUD pada aplikasi catatan pribadi menggunakan Node.js dan framework Hapi. Proyek ini memfokuskan pada manajemen data teks yang efisien dan struktur endpoint yang terorganisir.
+              </p>
+              <a href="https://github.com/ultraman14/personal-note-api" class="text-cyan-500 hover:text-cyan-600 font-medium">
+                Lihat Detail <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+            <img
+              src="image/bookshelf-app.png"
+              alt="Project 2" 
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span class="text-sm text-gray-500">Functional</span>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Book Shelf App API
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Layanan backend ini berfungsi untuk mengelola data rak buku digital, termasuk fitur pencarian dan pelacakan status baca. Proyek ini dibangun dengan validasi data yang ketat untuk memastikan integritas informasi buku yang disimpan.
+              </p>
+              <a href="https://github.com/ultraman14/bookshelf-api" class="text-cyan-500 hover:text-cyan-600 font-medium">
+                Lihat Detail <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+            <img
+              src="image/open-music-api.png"
+              alt="Project 3"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span class="text-sm text-gray-500">Scalable</span>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Open Music API
+              </h3>
+              <p class="text-gray-600 mb-4">
+                API ini menyediakan layanan katalog musik yang memungkinkan pengelolaan data album dan lagu secara dinamis. Sistem ini sudah menggunakan database PostgreSQL untuk penyimpanan data permanen dan mendukung relasi antar data yang lebih kompleks.
+              </p>
+              <a href="https://github.com/ultraman14/open-music-api" class="text-cyan-500 hover:text-cyan-600 font-medium">
+                Lihat Detail <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project Card 4 -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover">
+            <img
+              src="image/private.jpeg"
+              alt="Project 4"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span class="text-sm text-gray-500">Full Stack & AI</span>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">
+                Capstone Project Asah by Dicoding
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Dalam program Asah by Dicoding, saya mengerjakan Proyek Capstone yang berfokus pada pengembangan keterampilan dalam React Backend dengan AI. Namun, saya tidak dapat mengungkapkan detail spesifik proyek ini karena bersifat rahasia dan terikat oleh Perjanjian Kerahasiaan (NDA).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="pengalaman" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <p class="text-cyan-500 font-medium mb-2">Keahlian</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Keahlian Saya
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Berikut adalah teknologi dan tools yang saya kuasai untuk
+            membangun aplikasi web modern dan berkualitas.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <!-- Skill Card 1 - VS Code -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="vscode-gradient" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" style="stop-color:#0065A9"/>
+                    <stop offset="100%" style="stop-color:#007ACC"/>
+                  </linearGradient>
+                </defs>
+                <path fill="url(#vscode-gradient)" d="M180.828 252.605a15.872 15.872 0 0 0 12.65-.486l52.501-25.262a15.94 15.94 0 0 0 9.025-14.364V41.197a15.939 15.939 0 0 0-9.025-14.363l-52.5-25.263a15.877 15.877 0 0 0-18.115 3.084L74.438 96.835l-43.24-32.943a10.614 10.614 0 0 0-13.563.604L3.476 77.106a10.617 10.617 0 0 0 0 15.076l39.891 36.818-39.891 36.818a10.617 10.617 0 0 0 0 15.076l14.159 12.61a10.614 10.614 0 0 0 13.563.604l43.24-32.943 100.926 92.18a15.871 15.871 0 0 0 5.464 3.26Zm10.626-208.487 0 135.764L118.99 128l72.464-51.118Z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">
+              VS Code
+            </h3>
+          </div>
+
+          <!-- Skill Card 2 - HTML -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <i class="fa-brands fa-html5 text-6xl text-orange-500"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">HTML</h3>
+          </div>
+
+          <!-- Skill Card 3 - CSS -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <i class="fa-brands fa-css3-alt text-6xl text-blue-500"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">CSS</h3>
+          </div>
+
+          <!-- Skill Card 4 - JavaScript -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+                <rect width="256" height="256" fill="#F7DF1E" rx="28"/>
+                <path d="M67.312 213.932l19.59-11.856c3.78 6.701 7.218 12.371 15.465 12.371 7.905 0 12.889-3.092 12.889-15.12v-81.798h24.057v82.138c0 24.917-14.606 36.259-35.916 36.259-19.245 0-30.416-9.967-36.087-21.996M152.381 211.354l19.588-11.341c5.157 8.421 11.859 14.607 23.715 14.607 9.969 0 16.325-4.984 16.325-11.858 0-8.248-6.53-11.17-17.528-15.98l-6.013-2.58c-17.357-7.387-28.87-16.667-28.87-36.257 0-18.044 13.747-31.792 35.228-31.792 15.294 0 26.292 5.328 34.196 19.247L210.29 147.43c-4.125-7.389-8.591-10.31-15.465-10.31-7.046 0-11.514 4.468-11.514 10.31 0 7.217 4.468 10.14 14.778 14.608l6.014 2.577c20.45 8.765 31.963 17.7 31.963 37.804 0 21.654-17.012 33.51-39.867 33.51-22.339 0-36.774-10.654-43.819-24.574"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">
+              JavaScript
+            </h3>
+          </div>
+
+          <!-- Skill Card 5 - Git -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#DE4C36" d="M251.172 116.594L139.4 4.828c-6.433-6.437-16.873-6.437-23.314 0l-23.21 23.21 29.443 29.443c6.842-2.312 14.688-.761 20.142 4.693 5.48 5.489 7.02 13.402 4.652 20.266l28.375 28.376c6.865-2.365 14.786-.835 20.269 4.657 7.663 7.66 7.663 20.075 0 27.74-7.665 7.666-20.08 7.666-27.749 0-5.764-5.77-7.188-14.235-4.27-21.336l-26.462-26.462-.003 69.637a19.82 19.82 0 0 1 5.188 3.71c7.663 7.66 7.663 20.076 0 27.747-7.665 7.662-20.086 7.662-27.74 0-7.663-7.671-7.663-20.086 0-27.746a19.654 19.654 0 0 1 6.421-4.281V94.196a19.378 19.378 0 0 1-6.421-4.281c-5.806-5.798-7.202-14.317-4.227-21.446L81.47 39.442l-76.64 76.635c-6.44 6.443-6.44 16.884 0 23.322l111.774 111.768c6.435 6.438 16.873 6.438 23.316 0l111.251-111.249c6.438-6.44 6.438-16.887 0-23.324"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">Git</h3>
+          </div>
+
+          <!-- Skill Card 6 - React -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+                <g fill="#61DAFB">
+                  <circle cx="128" cy="128" r="18.5"/>
+                  <ellipse cx="128" cy="128" rx="95" ry="35" fill="none" stroke="#61DAFB" stroke-width="9"/>
+                  <ellipse cx="128" cy="128" rx="95" ry="35" fill="none" stroke="#61DAFB" stroke-width="9" transform="rotate(60 128 128)"/>
+                  <ellipse cx="128" cy="128" rx="95" ry="35" fill="none" stroke="#61DAFB" stroke-width="9" transform="rotate(120 128 128)"/>
+                </g>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">
+              React.js
+            </h3>
+          </div>
+
+          <!-- Skill Card 7 - Node.js -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <i class="fa-brands fa-node-js text-6xl text-green-500"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">
+              Node.js
+            </h3>
+          </div>
+
+          <!-- Skill Card 8 - Hapi.js -->
+          <div
+            class="bg-gray-50 rounded-lg p-8 shadow-md card-hover flex flex-col items-center justify-center"
+          >
+            <div class="w-20 h-20 mb-4 flex items-center justify-center">
+              <img src="image/hapi.png" alt="Hapi logo" class="w-20 h-20 object-contain" />
+                <defs>
+                  <linearGradient id="hapi-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF6B35"/>
+                    <stop offset="100%" stop-color="#F7931E"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="128" cy="128" r="120" fill="url(#hapi-gradient)"/>
+                <text
+                  x="128"
+                  y="150"
+                  text-anchor="middle"
+                  font-family="Poppins, Arial, sans-serif"
+                  font-size="72"
+                  font-weight="700"
+                  fill="#ffffff"
+                >
+                </text>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 text-center">
+              Hapi.js
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <p class="text-cyan-500 font-medium mb-2">Hubungi Saya</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Hubungi Saya
+          </h2>
+          <p class="text-gray-600">
+            Punya pertanyaan atau ingin berkolaborasi? Jangan ragu untuk
+            menghubungi saya. Saya akan senang mendengar dari Anda dan siap
+            menjawab pertanyaan atau diskusi yang ingin dibahas.
+          </p>
+        </div>
+
+        <form
+          id="contactForm"
+          class="space-y-6"
+          action="https://formsubmit.co/kamilusaditya@gmail.com"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="Pesan dari Website Portfolio" />
+          <input type="hidden" name="_captcha" value="false" />
+          <div>
+            <label class="block text-gray-700 mb-2">Nama</label>
+            <input
+              type="text"
+              name="name"
+              required
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-cyan-500 transition"
+              placeholder="Masukkan nama Anda"
+            />
+          </div>
+
+          <div>
+            <label class="block text-gray-700 mb-2">Email</label>
+            <input
+              type="email"
+              name="email"
+              required
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-cyan-500 transition"
+              placeholder="Masukkan email Anda"
+            />
+          </div>
+
+          <div>
+            <label class="block text-gray-700 mb-2">Pesan</label>
+            <textarea
+              name="message"
+              required
+              rows="6"
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-cyan-500 transition"
+              placeholder="Tulis pesan Anda di sini..."
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-cyan-500 text-white py-4 rounded-lg hover:bg-cyan-600 transition font-medium text-lg"
+          >
+            Kirim
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <h3 class="text-xl font-bold mb-4">Kamilus Aditya Catur Putra Widianto</h3>
+            <p class="text-gray-400 mb-4">
+              Junior Web Developer
+            </p>
+            <p class="text-gray-400">
+              Email: kamilusaditya@gmail.com<br />
+              Phone: +62 858-0712-0283
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-4">Kategori Halaman</h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#beranda"
+                  class="text-gray-400 hover:text-cyan-500 transition"
+                  >Beranda</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#tentang"
+                  class="text-gray-400 hover:text-cyan-500 transition"
+                  >Tentang Saya</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#portfolio"
+                  class="text-gray-400 hover:text-cyan-500 transition"
+                  >Portfolio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#pengalaman"
+                  class="text-gray-400 hover:text-cyan-500 transition"
+                  >Keahlian</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="text-gray-400 hover:text-cyan-500 transition"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-4">Toolkit</h3>
+            <ul class="space-y-2">
+              <li class="text-gray-400">VS Code</li>
+              <li class="text-gray-400">HTML</li>
+              <li class="text-gray-400">CSS</li>
+              <li class="text-gray-400">JavaScript</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 mt-8 pt-8">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-400 mb-4 md:mb-0">
+              © 2026 kamilusaditya. All rights reserved.
+            </p>
+
+            <div class="flex gap-4">
+              <a
+                href="https://www.linkedin.com/in/kamilusaditya"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a
+                href="https://instagram.com/kamilusaditya"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61587123879963"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a
+                href="https://github.com/ultraman14"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-cyan-500 transition"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button
+      id="scrollToTop"
+      class="fixed bottom-8 right-8 bg-cyan-500 text-white w-12 h-12 rounded-full shadow-lg hover:bg-cyan-600 transition opacity-0 pointer-events-none"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
